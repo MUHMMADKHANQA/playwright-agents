@@ -1,0 +1,19 @@
+{
+  "name": "playwright-agents",
+  "version": "1.0.0",
+  "description": "Playwright Test Agents with Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug"
+  },
+  "keywords": ["playwright", "testing", "agents", "pom"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
+
+
